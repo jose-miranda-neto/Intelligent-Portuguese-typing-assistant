@@ -8,7 +8,7 @@ Smart typing assistance. Help you to autofill and suggest relavent stuff
 - Full sentence suggestion
 - Allocated hot key to get the meaning of any word, select any word and press ctrl+c+v
 - Take screenshots and parse the words or name written in that page and suggest accordingly 
-
+- update
 
 ![](images/3.PNG)
 
